@@ -1,4 +1,4 @@
-#import libraries
+#streamlit_app
 import time
 from wordcloud import WordCloud
 from sklearn.svm import LinearSVC
